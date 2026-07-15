@@ -1,0 +1,1097 @@
+{
+  "source": "【総合型選抜】自己分析に活かせるChatGPTの㊙活用術.json",
+  "silence_source": "【総合型選抜】自己分析に活かせるChatGPTの㊙活用術.MP4",
+  "generated_at": "2026-07-15T01:33:28.447Z",
+  "stats": {
+    "filler": 30,
+    "filler_seconds": 11.73,
+    "silence": 134,
+    "silence_seconds": 144.693,
+    "total_cut_seconds": 156.358,
+    "video_seconds": 1442.45,
+    "estimated_result_seconds": 1286.092,
+    "markers": 4,
+    "hold_yellow": 0,
+    "long_silence_over_3s": 4
+  },
+  "cuts": [
+    {
+      "start": 8.33,
+      "end": 8.36,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 11.743,
+      "end": 12.961,
+      "type": "silence",
+      "reason": "silence 1.218s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 15.727,
+      "end": 16.374,
+      "type": "silence",
+      "reason": "silence 0.647s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 23.951,
+      "end": 24.624,
+      "type": "silence",
+      "reason": "silence 0.673s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 26.564,
+      "end": 27.505,
+      "type": "silence",
+      "reason": "silence 0.941s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 45.528,
+      "end": 46.177,
+      "type": "silence",
+      "reason": "silence 0.649s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 50.098,
+      "end": 51.586,
+      "type": "silence",
+      "reason": "silence 1.487s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 53.996,
+      "end": 54.649,
+      "type": "silence",
+      "reason": "silence 0.653s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 61.16,
+      "end": 61.6,
+      "type": "filler",
+      "reason": "filler word: うーん",
+      "text": "うーん。"
+    },
+    {
+      "start": 68.12,
+      "end": 69.12,
+      "type": "filler",
+      "reason": "disfluency tag; filler word: なんか",
+      "text": "なんか"
+    },
+    {
+      "start": 74.696,
+      "end": 75.312,
+      "type": "silence",
+      "reason": "silence 0.616s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 83.847,
+      "end": 84.423,
+      "type": "silence",
+      "reason": "silence 0.576s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 87.045,
+      "end": 88.085,
+      "type": "silence",
+      "reason": "silence 1.04s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 92.82,
+      "end": 93.56,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 128.861,
+      "end": 130.756,
+      "type": "silence",
+      "reason": "silence 1.339s (-30dB); silence 0.557s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 138.023,
+      "end": 138.564,
+      "type": "silence",
+      "reason": "silence 0.541s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 141.445,
+      "end": 142.506,
+      "type": "silence",
+      "reason": "silence 1.061s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 153.435,
+      "end": 154.063,
+      "type": "silence",
+      "reason": "silence 0.628s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 159.952,
+      "end": 162.25,
+      "type": "silence",
+      "reason": "silence 2.299s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 171.64,
+      "end": 171.68,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 173.777,
+      "end": 174.709,
+      "type": "silence",
+      "reason": "silence 0.932s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 177.03,
+      "end": 177.805,
+      "type": "silence",
+      "reason": "silence 0.775s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 178.878,
+      "end": 179.554,
+      "type": "silence",
+      "reason": "silence 0.677s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 185.386,
+      "end": 187.016,
+      "type": "silence",
+      "reason": "silence 0.548s (-30dB); silence 1.081s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 192.28,
+      "end": 192.6,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 208.755,
+      "end": 209.813,
+      "type": "silence",
+      "reason": "silence 1.058s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 213.028,
+      "end": 213.873,
+      "type": "silence",
+      "reason": "silence 0.845s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 218.757,
+      "end": 219.261,
+      "type": "silence",
+      "reason": "silence 0.504s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 242.203,
+      "end": 242.82,
+      "type": "silence",
+      "reason": "silence 0.617s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 243.2,
+      "end": 243.46,
+      "type": "filler",
+      "reason": "filler word: なんか",
+      "text": "なんか"
+    },
+    {
+      "start": 246.595,
+      "end": 247.204,
+      "type": "silence",
+      "reason": "silence 0.609s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 247.95,
+      "end": 248.24,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 250.34,
+      "end": 252.403,
+      "type": "silence",
+      "reason": "silence 2.063s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 264.024,
+      "end": 264.736,
+      "type": "silence",
+      "reason": "silence 0.712s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 265.086,
+      "end": 269.252,
+      "type": "silence",
+      "reason": "silence 4.166s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 282.314,
+      "end": 283.152,
+      "type": "silence",
+      "reason": "silence 0.839s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 286.136,
+      "end": 288.128,
+      "type": "silence",
+      "reason": "silence 1.992s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 288.728,
+      "end": 289.464,
+      "type": "silence",
+      "reason": "silence 0.737s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 299.282,
+      "end": 299.977,
+      "type": "silence",
+      "reason": "silence 0.694s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 300.312,
+      "end": 301.489,
+      "type": "silence",
+      "reason": "silence 1.177s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 304.19,
+      "end": 305.13,
+      "type": "silence",
+      "reason": "silence 0.939s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 314.594,
+      "end": 316.32,
+      "type": "silence+filler",
+      "reason": "silence 1.041s (-30dB); disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 319.213,
+      "end": 319.929,
+      "type": "silence",
+      "reason": "silence 0.716s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 322.661,
+      "end": 323.617,
+      "type": "silence",
+      "reason": "silence 0.956s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 325.94,
+      "end": 326.775,
+      "type": "silence",
+      "reason": "silence 0.835s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 330.68,
+      "end": 331.2,
+      "type": "filler",
+      "reason": "filler word: えー; disfluency tag",
+      "text": "えー、"
+    },
+    {
+      "start": 341.181,
+      "end": 342.379,
+      "type": "silence",
+      "reason": "silence 1.198s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 342.608,
+      "end": 343.363,
+      "type": "silence",
+      "reason": "silence 0.754s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 349.524,
+      "end": 350.029,
+      "type": "silence",
+      "reason": "silence 0.506s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 353.148,
+      "end": 353.753,
+      "type": "silence",
+      "reason": "silence 0.605s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 377.578,
+      "end": 378.351,
+      "type": "silence",
+      "reason": "silence 0.774s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 443.715,
+      "end": 444.76,
+      "type": "silence",
+      "reason": "silence 1.045s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 446.825,
+      "end": 447.343,
+      "type": "silence",
+      "reason": "silence 0.518s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 452.926,
+      "end": 453.524,
+      "type": "silence",
+      "reason": "silence 0.597s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 459.182,
+      "end": 459.716,
+      "type": "silence",
+      "reason": "silence 0.534s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 479.417,
+      "end": 480.019,
+      "type": "silence",
+      "reason": "silence 0.602s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 482.48,
+      "end": 483.099,
+      "type": "silence",
+      "reason": "silence 0.619s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 487.262,
+      "end": 488.468,
+      "type": "silence",
+      "reason": "silence 1.207s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 496.308,
+      "end": 496.883,
+      "type": "silence",
+      "reason": "silence 0.575s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 498.92,
+      "end": 499.23,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 499.356,
+      "end": 500.012,
+      "type": "silence",
+      "reason": "silence 0.655s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 510.988,
+      "end": 511.576,
+      "type": "silence",
+      "reason": "silence 0.588s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 514.901,
+      "end": 515.658,
+      "type": "silence",
+      "reason": "silence 0.757s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 540.8,
+      "end": 541.4,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 552.84,
+      "end": 553.39,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 561.51,
+      "end": 562.25,
+      "type": "silence",
+      "reason": "silence 0.74s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 565.979,
+      "end": 568.11,
+      "type": "silence",
+      "reason": "silence 1.36s (-30dB); silence 0.771s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 568.687,
+      "end": 569.32,
+      "type": "silence",
+      "reason": "silence 0.633s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 576.729,
+      "end": 577.38,
+      "type": "silence",
+      "reason": "silence 0.652s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 583.98,
+      "end": 585.797,
+      "type": "silence",
+      "reason": "silence 1.817s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 585.798,
+      "end": 586.572,
+      "type": "silence",
+      "reason": "silence 0.775s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 602.639,
+      "end": 603.761,
+      "type": "silence",
+      "reason": "silence 1.121s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 608.949,
+      "end": 609.483,
+      "type": "silence",
+      "reason": "silence 0.534s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 632.173,
+      "end": 633.338,
+      "type": "silence",
+      "reason": "silence 1.165s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 635.56,
+      "end": 635.8,
+      "type": "filler",
+      "reason": "filler word: なんか",
+      "text": "なんか"
+    },
+    {
+      "start": 643.423,
+      "end": 644.629,
+      "type": "silence",
+      "reason": "silence 0.636s (-30dB); silence 0.57s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 659.326,
+      "end": 661.602,
+      "type": "silence",
+      "reason": "silence 2.276s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 661.613,
+      "end": 662.755,
+      "type": "silence",
+      "reason": "silence 1.142s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 687.078,
+      "end": 687.667,
+      "type": "silence",
+      "reason": "silence 0.59s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 688.249,
+      "end": 688.871,
+      "type": "silence",
+      "reason": "silence 0.623s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 698.647,
+      "end": 700.855,
+      "type": "silence",
+      "reason": "silence 2.209s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 708.338,
+      "end": 709.179,
+      "type": "silence",
+      "reason": "silence 0.842s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 729.416,
+      "end": 730.281,
+      "type": "silence",
+      "reason": "silence 0.865s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 738.783,
+      "end": 739.979,
+      "type": "silence",
+      "reason": "silence 1.196s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 753.119,
+      "end": 755.165,
+      "type": "silence",
+      "reason": "silence 2.046s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 771.396,
+      "end": 772.108,
+      "type": "silence",
+      "reason": "silence 0.712s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 776.51,
+      "end": 777.095,
+      "type": "silence",
+      "reason": "silence 0.585s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 787.19,
+      "end": 788.016,
+      "type": "silence",
+      "reason": "silence 0.826s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 789.593,
+      "end": 790.19,
+      "type": "silence",
+      "reason": "silence 0.597s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 794.901,
+      "end": 795.852,
+      "type": "silence",
+      "reason": "silence 0.951s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 801.393,
+      "end": 802.178,
+      "type": "silence",
+      "reason": "silence 0.786s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 802.92,
+      "end": 803.52,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 817.744,
+      "end": 818.574,
+      "type": "silence",
+      "reason": "silence 0.831s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 826.378,
+      "end": 827.349,
+      "type": "silence",
+      "reason": "silence 0.971s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 827.35,
+      "end": 829.32,
+      "type": "silence+filler",
+      "reason": "silence 1.25s (-30dB); disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 839.757,
+      "end": 840.268,
+      "type": "silence",
+      "reason": "silence 0.512s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 866.2,
+      "end": 866.78,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 889.409,
+      "end": 890.579,
+      "type": "silence",
+      "reason": "silence 1.17s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 894.438,
+      "end": 896.232,
+      "type": "silence",
+      "reason": "silence 1.795s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 903.526,
+      "end": 904.449,
+      "type": "silence",
+      "reason": "silence 0.923s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 908.372,
+      "end": 909.406,
+      "type": "silence",
+      "reason": "silence 1.034s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 910.42,
+      "end": 911.246,
+      "type": "silence",
+      "reason": "silence 0.825s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 917.159,
+      "end": 919.116,
+      "type": "silence",
+      "reason": "silence 1.957s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 920.97,
+      "end": 921.36,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 924.187,
+      "end": 926.507,
+      "type": "silence",
+      "reason": "silence 2.32s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 972.39,
+      "end": 974.189,
+      "type": "silence",
+      "reason": "silence 1.799s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 974.191,
+      "end": 975.037,
+      "type": "silence",
+      "reason": "silence 0.846s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 977.467,
+      "end": 978.209,
+      "type": "silence",
+      "reason": "silence 0.742s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 979.273,
+      "end": 980.417,
+      "type": "silence",
+      "reason": "silence 1.145s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1012.09,
+      "end": 1012.992,
+      "type": "silence",
+      "reason": "silence 0.902s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1015.227,
+      "end": 1015.745,
+      "type": "silence",
+      "reason": "silence 0.518s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1021.265,
+      "end": 1021.771,
+      "type": "silence",
+      "reason": "silence 0.506s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1024.641,
+      "end": 1028.222,
+      "type": "silence",
+      "reason": "silence 3.581s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1029.53,
+      "end": 1029.84,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 1036,
+      "end": 1036.24,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 1039.236,
+      "end": 1040.496,
+      "type": "silence",
+      "reason": "silence 1.259s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1041.062,
+      "end": 1041.85,
+      "type": "silence",
+      "reason": "silence 0.788s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1047.44,
+      "end": 1047.8,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 1072.481,
+      "end": 1074.066,
+      "type": "silence",
+      "reason": "silence 1.586s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1076.945,
+      "end": 1077.861,
+      "type": "silence",
+      "reason": "silence 0.916s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1091.269,
+      "end": 1094.761,
+      "type": "silence",
+      "reason": "silence 3.492s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1097.595,
+      "end": 1098.601,
+      "type": "silence",
+      "reason": "silence 1.006s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1106.905,
+      "end": 1107.577,
+      "type": "silence",
+      "reason": "silence 0.671s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1110.344,
+      "end": 1111.469,
+      "type": "silence",
+      "reason": "silence 1.126s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1120.714,
+      "end": 1122.477,
+      "type": "silence",
+      "reason": "silence 1.763s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1141.56,
+      "end": 1141.8,
+      "type": "filler",
+      "reason": "filler word: あの",
+      "text": "あの"
+    },
+    {
+      "start": 1146.52,
+      "end": 1146.8,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 1153.32,
+      "end": 1153.54,
+      "type": "filler",
+      "reason": "filler word: なんか",
+      "text": "なんか"
+    },
+    {
+      "start": 1156.12,
+      "end": 1156.27,
+      "type": "filler",
+      "reason": "filler word: なんか",
+      "text": "なんか"
+    },
+    {
+      "start": 1163.879,
+      "end": 1164.644,
+      "type": "silence",
+      "reason": "silence 0.765s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1166.711,
+      "end": 1169.836,
+      "type": "silence",
+      "reason": "silence 3.125s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1186.003,
+      "end": 1186.609,
+      "type": "silence",
+      "reason": "silence 0.606s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1205.801,
+      "end": 1207.196,
+      "type": "silence",
+      "reason": "silence 1.394s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1249.911,
+      "end": 1250.714,
+      "type": "silence",
+      "reason": "silence 0.804s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1251.203,
+      "end": 1252.082,
+      "type": "silence",
+      "reason": "silence 0.879s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1256.2,
+      "end": 1256.48,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 1266.188,
+      "end": 1266.747,
+      "type": "silence",
+      "reason": "silence 0.56s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1266.76,
+      "end": 1267.68,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 1291.16,
+      "end": 1291.52,
+      "type": "filler",
+      "reason": "disfluency tag",
+      "text": ""
+    },
+    {
+      "start": 1304.224,
+      "end": 1306.539,
+      "type": "silence",
+      "reason": "silence 1.595s (-30dB); silence 0.72s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1307.024,
+      "end": 1307.532,
+      "type": "silence",
+      "reason": "silence 0.509s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1325.788,
+      "end": 1327.445,
+      "type": "silence",
+      "reason": "silence 1.657s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1335.271,
+      "end": 1336.39,
+      "type": "silence",
+      "reason": "silence 1.119s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1338.012,
+      "end": 1340.62,
+      "type": "silence",
+      "reason": "silence 1.045s (-30dB); silence 1.562s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1342.529,
+      "end": 1343.723,
+      "type": "silence",
+      "reason": "silence 1.194s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1343.724,
+      "end": 1344.519,
+      "type": "silence",
+      "reason": "silence 0.796s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1355.084,
+      "end": 1357.179,
+      "type": "silence",
+      "reason": "silence 2.095s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1369.146,
+      "end": 1369.88,
+      "type": "silence",
+      "reason": "silence 0.734s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1387.448,
+      "end": 1390.007,
+      "type": "silence",
+      "reason": "silence 2.559s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1404.244,
+      "end": 1404.955,
+      "type": "silence",
+      "reason": "silence 0.711s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1408.163,
+      "end": 1408.672,
+      "type": "silence",
+      "reason": "silence 0.508s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1428.201,
+      "end": 1430.604,
+      "type": "silence",
+      "reason": "silence 2.402s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1436.59,
+      "end": 1437.264,
+      "type": "silence",
+      "reason": "silence 0.674s (-30dB)",
+      "text": ""
+    },
+    {
+      "start": 1439.991,
+      "end": 1442.445,
+      "type": "silence",
+      "reason": "silence 2.454s (-30dB)",
+      "text": ""
+    }
+  ]
+}

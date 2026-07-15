@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script defer src="./index.js"></script>
+  </head>
+  <style>
+    body {
+      color: var(--uxp-host-text-color, white);
+      padding: 0 12px 16px;
+      overflow-y: auto;
+      height: 100vh;
+      font-size: 12px;
+    }
+
+    h3 {
+      margin: 12px 0 4px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    sp-button {
+      margin: 0;
+    }
+
+    .section {
+      margin-bottom: 10px;
+    }
+
+    #preview {
+      border: 1px solid #808080;
+      border-radius: 4px;
+      padding: 8px;
+      max-height: 260px;
+      overflow: auto;
+    }
+
+    #preview .placeholder {
+      color: var(--uxp-host-text-color-secondary, #999);
+    }
+
+    #preview .summary {
+      margin-bottom: 4px;
+    }
+
+    #preview .breakdown {
+      margin-bottom: 8px;
+      line-height: 1.8;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-right: 12px;
+      white-space: nowrap;
+    }
+
+    .swatch {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      margin-right: 4px;
+      vertical-align: middle;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 3px 6px;
+      border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--uxp-host-text-color-secondary, #bbb);
+      font-weight: 600;
+    }
+
+    td.cmt {
+      color: var(--uxp-host-text-color-secondary, #bbb);
+      max-width: 140px;
+      word-break: break-word;
+    }
+
+    .sub {
+      color: var(--uxp-host-text-color-secondary, #999);
+      font-size: 10px;
+    }
+
+    #plugin-body {
+      color: var(--uxp-host-text-color-secondary, white);
+      margin-top: 4px;
+      border: 1px solid #808080;
+      border-radius: 4px;
+      padding: 8px;
+      overflow: auto;
+      height: 140px;
+      font-family: monospace;
+      font-size: 11px;
+    }
+  </style>
+  <body>
+    <h3>慶教 編集アシスト</h3>
+
+    <div class="section controls">
+      <sp-button id="btn-export-transcript" variant="primary">文字起こしを書き出す</sp-button>
+    </div>
+
+    <h3>マーカー投入</h3>
+
+    <div class="section controls">
+      <sp-button id="btn-select-csv" variant="primary">CSVを選択</sp-button>
+      <sp-button id="btn-add-markers" variant="cta">マーカーを投入</sp-button>
+      <sp-button id="btn-remove-all" variant="warning">全マーカーを削除</sp-button>
+    </div>
+
+    <div class="section">
+      <div id="preview"></div>
+    </div>
+
+    <div class="section controls">
+      <h3 style="flex: 1">ログ</h3>
+      <sp-button id="btn-clear-log" quiet>ログをクリア</sp-button>
+    </div>
+    <div id="plugin-body"></div>
+  </body>
+</html>

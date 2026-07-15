@@ -1,0 +1,13 @@
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.wav
+*.mp3
+*.aac
+*.prproj
+*.prproj.bak
+node_modules/
+dist/
+.DS_Store
+*.log
